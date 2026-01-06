@@ -1,0 +1,16 @@
+# --- SECURITY ---
+.env
+.env.local
+.DS_Store
+
+# --- PYTHON (Backend) ---
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# --- NODE (Frontend) ---
+node_modules/
+dist/
+.output/
